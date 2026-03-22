@@ -1,0 +1,17 @@
+{
+  "name": "LAN Chat Premium",
+  "short_name": "LANChat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "description": "WhatsApp-like Chat on Local Network",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
